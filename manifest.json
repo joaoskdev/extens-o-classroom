@@ -1,0 +1,12 @@
+{
+  "host_permissions": [
+    "https://drive.google.com/drive/folders/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://drive.google.com/drive/folders/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
